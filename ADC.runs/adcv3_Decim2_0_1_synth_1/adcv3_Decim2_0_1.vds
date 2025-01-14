@@ -1,0 +1,37 @@
+#-----------------------------------------------------------
+# Vivado v2024.1.2 (64-bit)
+# SW Build 5164865 on Thu Sep  5 14:37:11 MDT 2024
+# IP Build 5164407 on Fri Sep  6 08:18:11 MDT 2024
+# SharedData Build 5164864 on Thu Sep 05 13:09:09 MDT 2024
+# Start of session at: Mon Jan 13 15:29:46 2025
+# Process ID: 53040
+# Current directory: D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.runs/adcv3_Decim2_0_1_synth_1
+# Command line: vivado.exe -log adcv3_Decim2_0_1.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source adcv3_Decim2_0_1.tcl
+# Log file: D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.runs/adcv3_Decim2_0_1_synth_1/adcv3_Decim2_0_1.vds
+# Journal file: D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.runs/adcv3_Decim2_0_1_synth_1\vivado.jou
+# Running On        :DonGun
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :22631
+# Processor Detail  :13th Gen Intel(R) Core(TM) i7-13700K
+# CPU Frequency     :3418 MHz
+# CPU Physical cores:16
+# CPU Logical cores :24
+# Host memory       :34122 MB
+# Swap memory       :8287 MB
+# Total Virtual     :42410 MB
+# Available Virtual :8513 MB
+#-----------------------------------------------------------
+source adcv3_Decim2_0_1.tcl -notrace
+create_project: Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 692.625 ; gain = 243.238
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: adcv3_Decim2_0_1
+INFO: [IP_Flow 19-6922] IPCACHE: Exporting cached entry af1b194596880f6e to dir: D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.runs/adcv3_Decim2_0_1_synth_1
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.cache/ip/2024.1.2/a/f/af1b194596880f6e/adcv3_Decim2_0_0.dcp to D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.runs/adcv3_Decim2_0_1_synth_1/adcv3_Decim2_0_1.dcp.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.cache/ip/2024.1.2/a/f/af1b194596880f6e/adcv3_Decim2_0_0_sim_netlist.v to D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.runs/adcv3_Decim2_0_1_synth_1/adcv3_Decim2_0_1_sim_netlist.v.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.cache/ip/2024.1.2/a/f/af1b194596880f6e/adcv3_Decim2_0_0_sim_netlist.vhdl to D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.runs/adcv3_Decim2_0_1_synth_1/adcv3_Decim2_0_1_sim_netlist.vhdl.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.cache/ip/2024.1.2/a/f/af1b194596880f6e/adcv3_Decim2_0_0_stub.v to D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.runs/adcv3_Decim2_0_1_synth_1/adcv3_Decim2_0_1_stub.v.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.cache/ip/2024.1.2/a/f/af1b194596880f6e/adcv3_Decim2_0_0_stub.vhdl to D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.runs/adcv3_Decim2_0_1_synth_1/adcv3_Decim2_0_1_stub.vhdl.
+INFO: [IP_Flow 19-4838] Using cached IP synthesis design for IP adcv3_Decim2_0_1, cache-ID = af1b194596880f6e.
+INFO: [Common 17-206] Exiting Vivado at Mon Jan 13 15:30:06 2025...

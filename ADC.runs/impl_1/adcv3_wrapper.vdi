@@ -1,0 +1,1673 @@
+#-----------------------------------------------------------
+# Vivado v2024.1.2 (64-bit)
+# SW Build 5164865 on Thu Sep  5 14:37:11 MDT 2024
+# IP Build 5164407 on Fri Sep  6 08:18:11 MDT 2024
+# SharedData Build 5164864 on Thu Sep 05 13:09:09 MDT 2024
+# Start of session at: Mon Jan 13 16:39:19 2025
+# Process ID: 42436
+# Current directory: D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.runs/impl_1
+# Command line: vivado.exe -log adcv3_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source adcv3_wrapper.tcl -notrace
+# Log file: D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.runs/impl_1/adcv3_wrapper.vdi
+# Journal file: D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.runs/impl_1\vivado.jou
+# Running On        :DonGun
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :22631
+# Processor Detail  :13th Gen Intel(R) Core(TM) i7-13700K
+# CPU Frequency     :3418 MHz
+# CPU Physical cores:16
+# CPU Logical cores :24
+# Host memory       :34122 MB
+# Swap memory       :9810 MB
+# Total Virtual     :43933 MB
+# Available Virtual :8756 MB
+#-----------------------------------------------------------
+source adcv3_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:02 ; elapsed = 00:00:07 . Memory (MB): peak = 692.457 ; gain = 239.293
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+Command: link_design -top adcv3_wrapper -part xc7z020clg400-1
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Device 21-9227] Part: xc7z020clg400-1 does not have CEAM library.
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_PmodAD1_0_0/adcv3_PmodAD1_0_0.dcp' for cell 'adcv3_i/PmodAD1_0'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_processing_system7_0_0/adcv3_processing_system7_0_0.dcp' for cell 'adcv3_i/processing_system7_0'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_rst_ps7_0_50M_0/adcv3_rst_ps7_0_50M_0.dcp' for cell 'adcv3_i/rst_ps7_0_50M'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_Decim2_0_0/adcv3_Decim2_0_0.dcp' for cell 'adcv3_i/adc_0/Decim2_0'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_Decim4_0_0/adcv3_Decim4_0_0.dcp' for cell 'adcv3_i/adc_0/Decim4_0'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_Decim5_0_0/adcv3_Decim5_0_0.dcp' for cell 'adcv3_i/adc_0/Decim5_0'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_Decim5_1_0/adcv3_Decim5_1_0.dcp' for cell 'adcv3_i/adc_0/Decim5_1'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_anchor_2/adcv3_anchor_2.dcp' for cell 'adcv3_i/adc_0/anchor'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_dma_1/adcv3_dma_1.dcp' for cell 'adcv3_i/adc_0/dma'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_filter_ctrl_1/adcv3_filter_ctrl_1.dcp' for cell 'adcv3_i/adc_0/filter_ctrl'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_filter_map_2/adcv3_filter_map_2.dcp' for cell 'adcv3_i/adc_0/filter_map'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_Decim2_0_1/adcv3_Decim2_0_1.dcp' for cell 'adcv3_i/adc_1/Decim2_0'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_Decim4_0_1/adcv3_Decim4_0_1.dcp' for cell 'adcv3_i/adc_1/Decim4_0'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_Decim5_0_1/adcv3_Decim5_0_1.dcp' for cell 'adcv3_i/adc_1/Decim5_0'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_Decim5_1_1/adcv3_Decim5_1_1.dcp' for cell 'adcv3_i/adc_1/Decim5_1'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_anchor_3/adcv3_anchor_3.dcp' for cell 'adcv3_i/adc_1/anchor'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_dma_2/adcv3_dma_2.dcp' for cell 'adcv3_i/adc_1/dma'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_filter_ctrl_2/adcv3_filter_ctrl_2.dcp' for cell 'adcv3_i/adc_1/filter_ctrl'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_filter_map_3/adcv3_filter_map_3.dcp' for cell 'adcv3_i/adc_1/filter_map'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_xbar_5/adcv3_xbar_5.dcp' for cell 'adcv3_i/axi_mem_intercon/xbar'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_pc_1/adcv3_auto_pc_1.dcp' for cell 'adcv3_i/axi_mem_intercon/m00_couplers/auto_pc'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_0/adcv3_auto_us_0.dcp' for cell 'adcv3_i/axi_mem_intercon/s00_couplers/auto_us'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_1/adcv3_auto_us_1.dcp' for cell 'adcv3_i/axi_mem_intercon/s01_couplers/auto_us'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_2/adcv3_auto_us_2.dcp' for cell 'adcv3_i/axi_mem_intercon/s02_couplers/auto_us'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_3/adcv3_auto_us_3.dcp' for cell 'adcv3_i/axi_mem_intercon/s03_couplers/auto_us'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_xbar_6/adcv3_xbar_6.dcp' for cell 'adcv3_i/ps7_0_axi_periph/xbar'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_pc_0/adcv3_auto_pc_0.dcp' for cell 'adcv3_i/ps7_0_axi_periph/s00_couplers/auto_pc'
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.439 . Memory (MB): peak = 1313.188 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 10843 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2024.1.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_processing_system7_0_0/adcv3_processing_system7_0_0.xdc] for cell 'adcv3_i/processing_system7_0/inst'
+Finished Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_processing_system7_0_0/adcv3_processing_system7_0_0.xdc] for cell 'adcv3_i/processing_system7_0/inst'
+Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_PmodAD1_0_0/src/pmod_bridge_0/pmod_bridge_0_board.xdc] for cell 'adcv3_i/PmodAD1_0/inst/PmodAD1_pmod_bridge/inst'
+Finished Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_PmodAD1_0_0/src/pmod_bridge_0/pmod_bridge_0_board.xdc] for cell 'adcv3_i/PmodAD1_0/inst/PmodAD1_pmod_bridge/inst'
+Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_PmodAD1_0_0/adcv3_PmodAD1_0_0_board.xdc] for cell 'adcv3_i/PmodAD1_0/inst'
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'BOARD_PART_PIN', because the property does not exist for objects of type 'pin'. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_PmodAD1_0_0/adcv3_PmodAD1_0_0_board.xdc:3]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'BOARD_PART_PIN', because the property does not exist for objects of type 'pin'. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_PmodAD1_0_0/adcv3_PmodAD1_0_0_board.xdc:4]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'BOARD_PART_PIN', because the property does not exist for objects of type 'pin'. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_PmodAD1_0_0/adcv3_PmodAD1_0_0_board.xdc:5]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'BOARD_PART_PIN', because the property does not exist for objects of type 'pin'. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_PmodAD1_0_0/adcv3_PmodAD1_0_0_board.xdc:6]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'BOARD_PART_PIN', because the property does not exist for objects of type 'pin'. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_PmodAD1_0_0/adcv3_PmodAD1_0_0_board.xdc:7]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'BOARD_PART_PIN', because the property does not exist for objects of type 'pin'. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_PmodAD1_0_0/adcv3_PmodAD1_0_0_board.xdc:8]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'BOARD_PART_PIN', because the property does not exist for objects of type 'pin'. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_PmodAD1_0_0/adcv3_PmodAD1_0_0_board.xdc:9]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'BOARD_PART_PIN', because the property does not exist for objects of type 'pin'. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_PmodAD1_0_0/adcv3_PmodAD1_0_0_board.xdc:10]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+Finished Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_PmodAD1_0_0/adcv3_PmodAD1_0_0_board.xdc] for cell 'adcv3_i/PmodAD1_0/inst'
+Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_rst_ps7_0_50M_0/adcv3_rst_ps7_0_50M_0_board.xdc] for cell 'adcv3_i/rst_ps7_0_50M/U0'
+Finished Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_rst_ps7_0_50M_0/adcv3_rst_ps7_0_50M_0_board.xdc] for cell 'adcv3_i/rst_ps7_0_50M/U0'
+Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_rst_ps7_0_50M_0/adcv3_rst_ps7_0_50M_0.xdc] for cell 'adcv3_i/rst_ps7_0_50M/U0'
+Finished Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_rst_ps7_0_50M_0/adcv3_rst_ps7_0_50M_0.xdc] for cell 'adcv3_i/rst_ps7_0_50M/U0'
+Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_filter_ctrl_1/adcv3_filter_ctrl_1_board.xdc] for cell 'adcv3_i/adc_0/filter_ctrl/U0'
+Finished Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_filter_ctrl_1/adcv3_filter_ctrl_1_board.xdc] for cell 'adcv3_i/adc_0/filter_ctrl/U0'
+Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_filter_ctrl_1/adcv3_filter_ctrl_1.xdc] for cell 'adcv3_i/adc_0/filter_ctrl/U0'
+Finished Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_filter_ctrl_1/adcv3_filter_ctrl_1.xdc] for cell 'adcv3_i/adc_0/filter_ctrl/U0'
+Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_dma_1/adcv3_dma_1.xdc] for cell 'adcv3_i/adc_0/dma/U0'
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_dma_1/adcv3_dma_1.xdc:52]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_dma_1/adcv3_dma_1.xdc:56]
+WARNING: [Vivado_Tcl 4-919] Waiver ID 'CDC-1' -from list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_dma_1/adcv3_dma_1.xdc:61]
+Finished Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_dma_1/adcv3_dma_1.xdc] for cell 'adcv3_i/adc_0/dma/U0'
+Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_filter_ctrl_2/adcv3_filter_ctrl_2_board.xdc] for cell 'adcv3_i/adc_1/filter_ctrl/U0'
+Finished Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_filter_ctrl_2/adcv3_filter_ctrl_2_board.xdc] for cell 'adcv3_i/adc_1/filter_ctrl/U0'
+Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_filter_ctrl_2/adcv3_filter_ctrl_2.xdc] for cell 'adcv3_i/adc_1/filter_ctrl/U0'
+Finished Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_filter_ctrl_2/adcv3_filter_ctrl_2.xdc] for cell 'adcv3_i/adc_1/filter_ctrl/U0'
+Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_dma_2/adcv3_dma_2.xdc] for cell 'adcv3_i/adc_1/dma/U0'
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_dma_2/adcv3_dma_2.xdc:52]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_dma_2/adcv3_dma_2.xdc:56]
+WARNING: [Vivado_Tcl 4-919] Waiver ID 'CDC-1' -from list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_dma_2/adcv3_dma_2.xdc:61]
+Finished Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_dma_2/adcv3_dma_2.xdc] for cell 'adcv3_i/adc_1/dma/U0'
+Parsing XDC File [D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.srcs/constrs_1/new/Z1.xdc]
+WARNING: [Vivado 12-584] No ports matched 'clk'. [D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.srcs/constrs_1/new/Z1.xdc:1]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.srcs/constrs_1/new/Z1.xdc:1]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'clk'. [D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.srcs/constrs_1/new/Z1.xdc:2]
+CRITICAL WARNING: [Vivado 12-4739] create_clock:No valid object(s) found for '-objects [get_ports clk]'. [D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.srcs/constrs_1/new/Z1.xdc:2]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+Finished Parsing XDC File [D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.srcs/constrs_1/new/Z1.xdc]
+Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_0/adcv3_auto_us_0_clocks.xdc] for cell 'adcv3_i/axi_mem_intercon/s00_couplers/auto_us/inst'
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_0/adcv3_auto_us_0_clocks.xdc:9]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_0/adcv3_auto_us_0_clocks.xdc:12]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_0/adcv3_auto_us_0_clocks.xdc:15]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_0/adcv3_auto_us_0_clocks.xdc:18]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_0/adcv3_auto_us_0_clocks.xdc:21]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_0/adcv3_auto_us_0_clocks.xdc:24]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_0/adcv3_auto_us_0_clocks.xdc:27]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_0/adcv3_auto_us_0_clocks.xdc:33]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_0/adcv3_auto_us_0_clocks.xdc:36]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_0/adcv3_auto_us_0_clocks.xdc:39]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_0/adcv3_auto_us_0_clocks.xdc:42]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_0/adcv3_auto_us_0_clocks.xdc:45]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_0/adcv3_auto_us_0_clocks.xdc:48]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_0/adcv3_auto_us_0_clocks.xdc:51]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_0/adcv3_auto_us_0_clocks.xdc:54]
+Finished Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_0/adcv3_auto_us_0_clocks.xdc] for cell 'adcv3_i/axi_mem_intercon/s00_couplers/auto_us/inst'
+Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_1/adcv3_auto_us_1_clocks.xdc] for cell 'adcv3_i/axi_mem_intercon/s01_couplers/auto_us/inst'
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_1/adcv3_auto_us_1_clocks.xdc:9]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_1/adcv3_auto_us_1_clocks.xdc:12]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_1/adcv3_auto_us_1_clocks.xdc:15]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_1/adcv3_auto_us_1_clocks.xdc:18]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_1/adcv3_auto_us_1_clocks.xdc:21]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_1/adcv3_auto_us_1_clocks.xdc:24]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_1/adcv3_auto_us_1_clocks.xdc:27]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_1/adcv3_auto_us_1_clocks.xdc:33]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_1/adcv3_auto_us_1_clocks.xdc:36]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_1/adcv3_auto_us_1_clocks.xdc:39]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_1/adcv3_auto_us_1_clocks.xdc:42]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_1/adcv3_auto_us_1_clocks.xdc:45]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_1/adcv3_auto_us_1_clocks.xdc:48]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_1/adcv3_auto_us_1_clocks.xdc:51]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_1/adcv3_auto_us_1_clocks.xdc:54]
+Finished Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_1/adcv3_auto_us_1_clocks.xdc] for cell 'adcv3_i/axi_mem_intercon/s01_couplers/auto_us/inst'
+Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_2/adcv3_auto_us_2_clocks.xdc] for cell 'adcv3_i/axi_mem_intercon/s02_couplers/auto_us/inst'
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_2/adcv3_auto_us_2_clocks.xdc:9]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_2/adcv3_auto_us_2_clocks.xdc:12]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_2/adcv3_auto_us_2_clocks.xdc:15]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_2/adcv3_auto_us_2_clocks.xdc:18]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_2/adcv3_auto_us_2_clocks.xdc:21]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_2/adcv3_auto_us_2_clocks.xdc:24]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_2/adcv3_auto_us_2_clocks.xdc:27]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_2/adcv3_auto_us_2_clocks.xdc:33]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_2/adcv3_auto_us_2_clocks.xdc:36]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_2/adcv3_auto_us_2_clocks.xdc:39]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_2/adcv3_auto_us_2_clocks.xdc:42]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_2/adcv3_auto_us_2_clocks.xdc:45]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_2/adcv3_auto_us_2_clocks.xdc:48]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_2/adcv3_auto_us_2_clocks.xdc:51]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_2/adcv3_auto_us_2_clocks.xdc:54]
+Finished Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_2/adcv3_auto_us_2_clocks.xdc] for cell 'adcv3_i/axi_mem_intercon/s02_couplers/auto_us/inst'
+Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_3/adcv3_auto_us_3_clocks.xdc] for cell 'adcv3_i/axi_mem_intercon/s03_couplers/auto_us/inst'
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_3/adcv3_auto_us_3_clocks.xdc:9]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_3/adcv3_auto_us_3_clocks.xdc:12]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_3/adcv3_auto_us_3_clocks.xdc:15]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_3/adcv3_auto_us_3_clocks.xdc:18]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_3/adcv3_auto_us_3_clocks.xdc:21]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_3/adcv3_auto_us_3_clocks.xdc:24]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_3/adcv3_auto_us_3_clocks.xdc:27]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_3/adcv3_auto_us_3_clocks.xdc:33]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_3/adcv3_auto_us_3_clocks.xdc:36]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_3/adcv3_auto_us_3_clocks.xdc:39]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_3/adcv3_auto_us_3_clocks.xdc:42]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_3/adcv3_auto_us_3_clocks.xdc:45]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_3/adcv3_auto_us_3_clocks.xdc:48]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_3/adcv3_auto_us_3_clocks.xdc:51]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_3/adcv3_auto_us_3_clocks.xdc:54]
+Finished Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_auto_us_3/adcv3_auto_us_3_clocks.xdc] for cell 'adcv3_i/axi_mem_intercon/s03_couplers/auto_us/inst'
+Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_dma_1/adcv3_dma_1_clocks.xdc] for cell 'adcv3_i/adc_0/dma/U0'
+Finished Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_dma_1/adcv3_dma_1_clocks.xdc] for cell 'adcv3_i/adc_0/dma/U0'
+Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_dma_2/adcv3_dma_2_clocks.xdc] for cell 'adcv3_i/adc_1/dma/U0'
+Finished Parsing XDC File [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_dma_2/adcv3_dma_2_clocks.xdc] for cell 'adcv3_i/adc_1/dma/U0'
+INFO: [Project 1-1714] 9 XPM XDC files have been applied to the design.
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-1687] 60 scoped IP constraints or related sub-commands were skipped due to synthesis logic optimizations usually triggered by constant connectivity or unconnected output pins. To review the skipped constraints and messages, run the command 'set_param netlist.IPMsgFiltering false' before opening the design.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 2157.312 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 17 instances were transformed.
+  IOBUF => IOBUF (IBUF, OBUFT): 8 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 6 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 3 instances
+
+40 Infos, 68 Warnings, 10 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+link_design: Time (s): cpu = 00:00:10 ; elapsed = 00:00:24 . Memory (MB): peak = 2157.312 ; gain = 1422.309
+Command: opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.661 . Memory (MB): peak = 2157.312 ; gain = 0.000
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Cache Timing Information Task | Checksum: c5b271b3
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2157.312 ; gain = 0.000
+
+Starting Logic Optimization Task
+
+Phase 1 Initialization
+
+Phase 1.1 Core Generation And Design Setup
+Phase 1.1 Core Generation And Design Setup | Checksum: c5b271b3
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 2497.012 ; gain = 0.000
+
+Phase 1.2 Setup Constraints And Sort Netlist
+Phase 1.2 Setup Constraints And Sort Netlist | Checksum: c5b271b3
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.030 . Memory (MB): peak = 2497.012 ; gain = 0.000
+Phase 1 Initialization | Checksum: c5b271b3
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.035 . Memory (MB): peak = 2497.012 ; gain = 0.000
+
+Phase 2 Timer Update And Timing Data Collection
+
+Phase 2.1 Timer Update
+Phase 2.1 Timer Update | Checksum: c5b271b3
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.946 . Memory (MB): peak = 2581.402 ; gain = 84.391
+
+Phase 2.2 Timing Data Collection
+Phase 2.2 Timing Data Collection | Checksum: c5b271b3
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:01 . Memory (MB): peak = 2581.402 ; gain = 84.391
+Phase 2 Timer Update And Timing Data Collection | Checksum: c5b271b3
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:01 . Memory (MB): peak = 2581.402 ; gain = 84.391
+
+Phase 3 Retarget
+INFO: [Opt 31-1834] Total Chains To Be Transformed Were: 0 AND Number of Transformed insts Created are: 0
+INFO: [Opt 31-1566] Pulled 13 inverters resulting in an inversion of 105 pins
+INFO: [Opt 31-138] Pushed 4 inverter(s) to 12 load pin(s).
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 3 Retarget | Checksum: 204a1e8dd
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:02 . Memory (MB): peak = 2581.402 ; gain = 84.391
+Retarget | Checksum: 204a1e8dd
+INFO: [Opt 31-389] Phase Retarget created 85 cells and removed 216 cells
+INFO: [Opt 31-1021] In phase Retarget, 27 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 4 Constant propagation
+INFO: [Opt 31-138] Pushed 6 inverter(s) to 20 load pin(s).
+Phase 4 Constant propagation | Checksum: 1c7dc84d8
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:02 . Memory (MB): peak = 2581.402 ; gain = 84.391
+Constant propagation | Checksum: 1c7dc84d8
+INFO: [Opt 31-389] Phase Constant propagation created 436 cells and removed 1092 cells
+INFO: [Opt 31-1021] In phase Constant propagation, 27 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 5 Sweep
+Phase 5 Sweep | Checksum: 1a54e5896
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:03 . Memory (MB): peak = 2581.402 ; gain = 84.391
+Sweep | Checksum: 1a54e5896
+INFO: [Opt 31-389] Phase Sweep created 0 cells and removed 782 cells
+INFO: [Opt 31-1021] In phase Sweep, 98 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 6 BUFG optimization
+Phase 6 BUFG optimization | Checksum: 1a54e5896
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:03 . Memory (MB): peak = 2581.402 ; gain = 84.391
+BUFG optimization | Checksum: 1a54e5896
+INFO: [Opt 31-662] Phase BUFG optimization created 0 cells of which 0 are BUFGs and removed 0 cells.
+
+Phase 7 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 7 Shift Register Optimization | Checksum: 1a54e5896
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:03 . Memory (MB): peak = 2581.402 ; gain = 84.391
+Shift Register Optimization | Checksum: 1a54e5896
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 8 Post Processing Netlist
+Phase 8 Post Processing Netlist | Checksum: 1b3400ae0
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:03 . Memory (MB): peak = 2581.402 ; gain = 84.391
+Post Processing Netlist | Checksum: 1b3400ae0
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+INFO: [Opt 31-1021] In phase Post Processing Netlist, 33 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 9 Finalization
+
+Phase 9.1 Finalizing Design Cores and Updating Shapes
+Phase 9.1 Finalizing Design Cores and Updating Shapes | Checksum: 1a9110d4a
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:05 . Memory (MB): peak = 2581.402 ; gain = 84.391
+
+Phase 9.2 Verifying Netlist Connectivity
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.058 . Memory (MB): peak = 2581.402 ; gain = 0.000
+Phase 9.2 Verifying Netlist Connectivity | Checksum: 1a9110d4a
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:05 . Memory (MB): peak = 2581.402 ; gain = 84.391
+Phase 9 Finalization | Checksum: 1a9110d4a
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:05 . Memory (MB): peak = 2581.402 ; gain = 84.391
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |              85  |             216  |                                             27  |
+|  Constant propagation         |             436  |            1092  |                                             27  |
+|  Sweep                        |               0  |             782  |                                             98  |
+|  BUFG optimization            |               0  |               0  |                                              0  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               0  |                                             33  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+Ending Logic Optimization Task | Checksum: 1a9110d4a
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:05 . Memory (MB): peak = 2581.402 ; gain = 84.391
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+INFO: [Pwropt 34-9] Applying IDT optimizations ...
+INFO: [Pwropt 34-10] Applying ODC optimizations ...
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+
+
+Starting PowerOpt Patch Enables Task
+INFO: [Pwropt 34-162] WRITE_MODE attribute of 0 BRAM(s) out of a total of 10 has been updated to save power. Run report_power_opt to get a complete listing of the BRAMs updated.
+INFO: [Pwropt 34-201] Structural ODC has moved 0 WE to EN ports
+Number of BRAM Ports augmented: 10 newly gated: 0 Total Ports: 20
+Ending PowerOpt Patch Enables Task | Checksum: 1536fd696
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.111 . Memory (MB): peak = 2975.590 ; gain = 0.000
+Ending Power Optimization Task | Checksum: 1536fd696
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2975.590 ; gain = 394.188
+
+Starting Final Cleanup Task
+Ending Final Cleanup Task | Checksum: 1536fd696
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 2975.590 ; gain = 0.000
+
+Starting Netlist Obfuscation Task
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.022 . Memory (MB): peak = 2975.590 ; gain = 0.000
+Ending Netlist Obfuscation Task | Checksum: 186ab1eca
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.028 . Memory (MB): peak = 2975.590 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Implementation
+68 Infos, 68 Warnings, 10 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+opt_design: Time (s): cpu = 00:00:08 ; elapsed = 00:00:14 . Memory (MB): peak = 2975.590 ; gain = 818.277
+INFO: [Vivado 12-24828] Executing command : report_drc -file adcv3_wrapper_drc_opted.rpt -pb adcv3_wrapper_drc_opted.pb -rpx adcv3_wrapper_drc_opted.rpx
+Command: report_drc -file adcv3_wrapper_drc_opted.rpt -pb adcv3_wrapper_drc_opted.pb -rpx adcv3_wrapper_drc_opted.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.runs/impl_1/adcv3_wrapper_drc_opted.rpt.
+report_drc completed successfully
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 2975.590 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2975.590 ; gain = 0.000
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.066 . Memory (MB): peak = 2975.590 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2975.590 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 2975.590 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.086 . Memory (MB): peak = 2975.590 ; gain = 0.000
+Write ShapeDB Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.100 . Memory (MB): peak = 2975.590 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.runs/impl_1/adcv3_wrapper_opt.dcp' has been generated.
+Command: place_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-83] Releasing license: Implementation
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+INFO: [Place 30-611] Multithreading enabled for place_design using a maximum of 2 CPUs
+
+Starting Placer Task
+
+Phase 1 Placer Initialization
+
+Phase 1.1 Placer Initialization Netlist Sorting
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 2975.590 ; gain = 0.000
+Phase 1.1 Placer Initialization Netlist Sorting | Checksum: 139f6bf1c
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.018 . Memory (MB): peak = 2975.590 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 2975.590 ; gain = 0.000
+
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device | Checksum: 183635af9
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:03 . Memory (MB): peak = 2975.590 ; gain = 0.000
+
+Phase 1.3 Build Placer Netlist Model
+WARNING: [Place 30-770] High register utilization is forcing place_design to place up to 8 registers per slice which may impact placement success and/or routing congestion.
+Phase 1.3 Build Placer Netlist Model | Checksum: 2241fdc2d
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:10 . Memory (MB): peak = 2975.590 ; gain = 0.000
+
+Phase 1.4 Constrain Clocks/Macros
+Phase 1.4 Constrain Clocks/Macros | Checksum: 2241fdc2d
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:10 . Memory (MB): peak = 2975.590 ; gain = 0.000
+Phase 1 Placer Initialization | Checksum: 2241fdc2d
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:10 . Memory (MB): peak = 2975.590 ; gain = 0.000
+
+Phase 2 Global Placement
+
+Phase 2.1 Floorplanning
+Phase 2.1 Floorplanning | Checksum: 2d0cde739
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:13 . Memory (MB): peak = 2975.590 ; gain = 0.000
+
+Phase 2.2 Update Timing before SLR Path Opt
+Phase 2.2 Update Timing before SLR Path Opt | Checksum: 1eead11c5
+
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:14 . Memory (MB): peak = 2975.590 ; gain = 0.000
+
+Phase 2.3 Post-Processing in Floorplanning
+Phase 2.3 Post-Processing in Floorplanning | Checksum: 1eead11c5
+
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:14 . Memory (MB): peak = 2975.590 ; gain = 0.000
+
+Phase 2.4 Global Placement Core
+
+Phase 2.4.1 UpdateTiming Before Physical Synthesis
+Phase 2.4.1 UpdateTiming Before Physical Synthesis | Checksum: 27486c8bf
+
+Time (s): cpu = 00:00:15 ; elapsed = 00:00:38 . Memory (MB): peak = 2975.590 ; gain = 0.000
+
+Phase 2.4.2 Physical Synthesis In Placer
+INFO: [Physopt 32-1035] Found 114 LUTNM shape to break, 2498 LUT instances to create LUTNM shape
+INFO: [Physopt 32-1044] Break lutnm for timing: one critical 62, two critical 52, total 114, new lutff created 0
+INFO: [Physopt 32-1138] End 1 Pass. Optimized 1207 nets or LUTs. Breaked 114 LUTs, combined 1093 existing LUTs and moved 0 existing LUT
+INFO: [Physopt 32-1408] Pass 1. Identified 4 candidate nets for high-fanout optimization.
+INFO: [Physopt 32-81] Processed net adcv3_i/adc_0/anchor/inst/stream_index_reg[2]. Replicated 12 times.
+INFO: [Physopt 32-81] Processed net adcv3_i/adc_1/anchor/inst/stream_index_reg[2]. Replicated 12 times.
+INFO: [Physopt 32-81] Processed net adcv3_i/adc_0/anchor/inst/stream_index_reg[3]. Replicated 6 times.
+INFO: [Physopt 32-81] Processed net adcv3_i/adc_1/anchor/inst/stream_index_reg[3]. Replicated 6 times.
+INFO: [Physopt 32-232] Optimized 4 nets. Created 36 new instances.
+INFO: [Physopt 32-775] End 1 Pass. Optimized 4 nets or cells. Created 36 new cells, deleted 0 existing cell and moved 0 existing cell
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.161 . Memory (MB): peak = 2975.590 ; gain = 0.000
+INFO: [Physopt 32-456] No candidate cells for DSP register optimization found in the design.
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-1123] No candidate cells found for Shift Register to Pipeline optimization
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-1401] No candidate cells found for Shift Register optimization.
+INFO: [Physopt 32-677] No candidate cells for Shift Register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-526] No candidate cells for BRAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-846] No candidate cells for URAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-846] No candidate cells for URAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-949] No candidate nets found for dynamic/static region interface net replication
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 2975.590 ; gain = 0.000
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization                                     |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  LUT Combining                                    |          114  |           1093  |                  1207  |           0  |           1  |  00:00:01  |
+|  Retime                                           |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Very High Fanout                                 |           36  |              0  |                     4  |           0  |           1  |  00:00:01  |
+|  DSP Register                                     |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Shift Register to Pipeline                       |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Shift Register                                   |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  BRAM Register                                    |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  URAM Register                                    |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Dynamic/Static Region Interface Net Replication  |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Total                                            |          150  |           1093  |                  1211  |           0  |           9  |  00:00:02  |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Phase 2.4.2 Physical Synthesis In Placer | Checksum: 1afee90bd
+
+Time (s): cpu = 00:00:17 ; elapsed = 00:00:43 . Memory (MB): peak = 2975.590 ; gain = 0.000
+Phase 2.4 Global Placement Core | Checksum: 2527e03c7
+
+Time (s): cpu = 00:00:17 ; elapsed = 00:00:44 . Memory (MB): peak = 2975.590 ; gain = 0.000
+Phase 2 Global Placement | Checksum: 2527e03c7
+
+Time (s): cpu = 00:00:17 ; elapsed = 00:00:44 . Memory (MB): peak = 2975.590 ; gain = 0.000
+
+Phase 3 Detail Placement
+
+Phase 3.1 Commit Multi Column Macros
+Phase 3.1 Commit Multi Column Macros | Checksum: 1dcb31925
+
+Time (s): cpu = 00:00:18 ; elapsed = 00:00:46 . Memory (MB): peak = 2975.590 ; gain = 0.000
+
+Phase 3.2 Commit Most Macros & LUTRAMs
+Phase 3.2 Commit Most Macros & LUTRAMs | Checksum: 28d1db37e
+
+Time (s): cpu = 00:00:20 ; elapsed = 00:00:52 . Memory (MB): peak = 2975.590 ; gain = 0.000
+
+Phase 3.3 Area Swap Optimization
+Phase 3.3 Area Swap Optimization | Checksum: 1b01a844b
+
+Time (s): cpu = 00:00:20 ; elapsed = 00:00:52 . Memory (MB): peak = 2975.590 ; gain = 0.000
+
+Phase 3.4 Pipeline Register Optimization
+Phase 3.4 Pipeline Register Optimization | Checksum: 1b99685e2
+
+Time (s): cpu = 00:00:20 ; elapsed = 00:00:52 . Memory (MB): peak = 2975.590 ; gain = 0.000
+
+Phase 3.5 Fast Optimization
+Phase 3.5 Fast Optimization | Checksum: 1f98d2b44
+
+Time (s): cpu = 00:00:23 ; elapsed = 00:00:59 . Memory (MB): peak = 2975.590 ; gain = 0.000
+
+Phase 3.6 Small Shape Detail Placement
+Phase 3.6 Small Shape Detail Placement | Checksum: 13feadb26
+
+Time (s): cpu = 00:00:30 ; elapsed = 00:01:35 . Memory (MB): peak = 2975.590 ; gain = 0.000
+
+Phase 3.7 Re-assign LUT pins
+Phase 3.7 Re-assign LUT pins | Checksum: 1a9382827
+
+Time (s): cpu = 00:00:30 ; elapsed = 00:01:36 . Memory (MB): peak = 2975.590 ; gain = 0.000
+
+Phase 3.8 Pipeline Register Optimization
+Phase 3.8 Pipeline Register Optimization | Checksum: 24983522f
+
+Time (s): cpu = 00:00:30 ; elapsed = 00:01:37 . Memory (MB): peak = 2975.590 ; gain = 0.000
+
+Phase 3.9 Fast Optimization
+Phase 3.9 Fast Optimization | Checksum: 202ad8d86
+
+Time (s): cpu = 00:00:32 ; elapsed = 00:01:45 . Memory (MB): peak = 2975.590 ; gain = 0.000
+Phase 3 Detail Placement | Checksum: 202ad8d86
+
+Time (s): cpu = 00:00:32 ; elapsed = 00:01:45 . Memory (MB): peak = 2975.590 ; gain = 0.000
+
+Phase 4 Post Placement Optimization and Clean-Up
+
+Phase 4.1 Post Commit Optimization
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+
+Phase 4.1.1 Post Placement Optimization
+Post Placement Optimization Initialization | Checksum: 1cb81ba54
+
+Phase 4.1.1.1 BUFG Insertion
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 2 CPUs
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.343 | TNS=-417.334 |
+Phase 1 Physical Synthesis Initialization | Checksum: 166020eae
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:01 . Memory (MB): peak = 3084.879 ; gain = 50.496
+INFO: [Place 46-33] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/p_0_in, BUFG insertion was skipped due to placement/routing conflicts.
+INFO: [Place 46-33] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/p_0_in, BUFG insertion was skipped due to placement/routing conflicts.
+INFO: [Place 46-33] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/p_0_in, BUFG insertion was skipped due to placement/routing conflicts.
+INFO: [Place 46-33] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/p_0_in, BUFG insertion was skipped due to placement/routing conflicts.
+INFO: [Place 46-33] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/din_rdy_posedge, BUFG insertion was skipped due to placement/routing conflicts.
+INFO: [Place 46-33] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/din_rdy_posedge, BUFG insertion was skipped due to placement/routing conflicts.
+INFO: [Place 46-33] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/din_rdy_posedge, BUFG insertion was skipped due to placement/routing conflicts.
+INFO: [Place 46-33] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/din_rdy_posedge, BUFG insertion was skipped due to placement/routing conflicts.
+INFO: [Place 46-33] Processed net adcv3_i/adc_0/Decim4_0/inst/fir_filter_inst/p_0_in, BUFG insertion was skipped due to placement/routing conflicts.
+INFO: [Place 46-33] Processed net adcv3_i/adc_0/Decim4_0/inst/fir_filter_inst/din_rdy_posedge, BUFG insertion was skipped due to placement/routing conflicts.
+INFO: [Place 46-33] Processed net adcv3_i/adc_1/Decim4_0/inst/fir_filter_inst/p_0_in, BUFG insertion was skipped due to placement/routing conflicts.
+INFO: [Place 46-33] Processed net adcv3_i/adc_1/Decim4_0/inst/fir_filter_inst/din_rdy_posedge, BUFG insertion was skipped due to placement/routing conflicts.
+INFO: [Place 46-56] BUFG insertion identified 12 candidate nets. Inserted BUFG: 0, Replicated BUFG Driver: 0, Skipped due to Placement/Routing Conflicts: 12, Skipped due to Timing Degradation: 0, Skipped due to netlist editing failed: 0.
+Ending Physical Synthesis Task | Checksum: 14f2d23d0
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 3091.250 ; gain = 56.867
+Phase 4.1.1.1 BUFG Insertion | Checksum: 1cb81ba54
+
+Time (s): cpu = 00:00:35 ; elapsed = 00:01:56 . Memory (MB): peak = 3091.250 ; gain = 115.660
+
+Phase 4.1.1.2 Post Placement Timing Optimization
+INFO: [Place 30-746] Post Placement Timing Summary WNS=-1.714. For the most accurate timing information please run report_timing.
+Phase 4.1.1.2 Post Placement Timing Optimization | Checksum: 181793d2f
+
+Time (s): cpu = 00:00:38 ; elapsed = 00:02:07 . Memory (MB): peak = 3153.352 ; gain = 177.762
+
+Time (s): cpu = 00:00:38 ; elapsed = 00:02:07 . Memory (MB): peak = 3153.352 ; gain = 177.762
+Phase 4.1 Post Commit Optimization | Checksum: 181793d2f
+
+Time (s): cpu = 00:00:38 ; elapsed = 00:02:07 . Memory (MB): peak = 3153.352 ; gain = 177.762
+
+Phase 4.2 Post Placement Cleanup
+Phase 4.2 Post Placement Cleanup | Checksum: 181793d2f
+
+Time (s): cpu = 00:00:38 ; elapsed = 00:02:07 . Memory (MB): peak = 3153.352 ; gain = 177.762
+
+Phase 4.3 Placer Reporting
+
+Phase 4.3.1 Print Estimated Congestion
+INFO: [Place 30-612] Post-Placement Estimated Congestion 
+ ____________________________________________________
+|           | Global Congestion | Short Congestion  |
+| Direction | Region Size       | Region Size       |
+|___________|___________________|___________________|
+|      North|                1x1|                4x4|
+|___________|___________________|___________________|
+|      South|                1x1|                4x4|
+|___________|___________________|___________________|
+|       East|                1x1|                4x4|
+|___________|___________________|___________________|
+|       West|                2x2|                4x4|
+|___________|___________________|___________________|
+
+Phase 4.3.1 Print Estimated Congestion | Checksum: 181793d2f
+
+Time (s): cpu = 00:00:38 ; elapsed = 00:02:07 . Memory (MB): peak = 3153.352 ; gain = 177.762
+Phase 4.3 Placer Reporting | Checksum: 181793d2f
+
+Time (s): cpu = 00:00:38 ; elapsed = 00:02:08 . Memory (MB): peak = 3153.352 ; gain = 177.762
+
+Phase 4.4 Final Placement Cleanup
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.033 . Memory (MB): peak = 3153.352 ; gain = 0.000
+
+Time (s): cpu = 00:00:38 ; elapsed = 00:02:08 . Memory (MB): peak = 3153.352 ; gain = 177.762
+Phase 4 Post Placement Optimization and Clean-Up | Checksum: 1fbb572a5
+
+Time (s): cpu = 00:00:38 ; elapsed = 00:02:08 . Memory (MB): peak = 3153.352 ; gain = 177.762
+Ending Placer Task | Checksum: 13b96e502
+
+Time (s): cpu = 00:00:38 ; elapsed = 00:02:08 . Memory (MB): peak = 3153.352 ; gain = 177.762
+127 Infos, 69 Warnings, 10 Critical Warnings and 0 Errors encountered.
+place_design completed successfully
+place_design: Time (s): cpu = 00:00:39 ; elapsed = 00:02:10 . Memory (MB): peak = 3153.352 ; gain = 177.762
+INFO: [Vivado 12-24838] Running report commands "report_control_sets, report_io, report_utilization" in parallel.
+Running report generation with 2 threads.
+INFO: [Vivado 12-24828] Executing command : report_io -file adcv3_wrapper_io_placed.rpt
+report_io: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.038 . Memory (MB): peak = 3153.352 ; gain = 0.000
+INFO: [Vivado 12-24828] Executing command : report_control_sets -verbose -file adcv3_wrapper_control_sets_placed.rpt
+report_control_sets: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.143 . Memory (MB): peak = 3153.352 ; gain = 0.000
+INFO: [Vivado 12-24828] Executing command : report_utilization -file adcv3_wrapper_utilization_placed.rpt -pb adcv3_wrapper_utilization_placed.pb
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.107 . Memory (MB): peak = 3153.352 ; gain = 0.000
+Wrote PlaceDB: Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 3153.352 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3153.352 ; gain = 0.000
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.049 . Memory (MB): peak = 3153.352 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.059 . Memory (MB): peak = 3153.352 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 3153.352 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 3153.352 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.runs/impl_1/adcv3_wrapper_placed.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:05 ; elapsed = 00:00:08 . Memory (MB): peak = 3153.352 ; gain = 0.000
+Command: phys_opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+
+Starting Initial Update Timing Task
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 3288.691 ; gain = 135.340
+INFO: [Vivado_Tcl 4-1435] PhysOpt_Tcl_Interface Runtime Before Starting Physical Synthesis Task | CPU: 3.00s |  WALL: 6.39s
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 3289.180 ; gain = 0.488
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 2 CPUs
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.714 | TNS=-273.098 |
+Phase 1 Physical Synthesis Initialization | Checksum: 76aa647b
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 3295.180 ; gain = 6.000
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.714 | TNS=-273.098 |
+
+Phase 2 DSP Register Optimization
+INFO: [Physopt 32-456] No candidate cells for DSP register optimization found in the design.
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+Phase 2 DSP Register Optimization | Checksum: 76aa647b
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 3295.180 ; gain = 6.000
+
+Phase 3 Critical Path Optimization
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.714 | TNS=-273.098 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[22]_19[27]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[22][25]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[22][21]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_5_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_5_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_5_comp.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_16_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.709 | TNS=-272.407 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[6]_7[25]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[6][24]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[6][20]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[6][16]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[6][12]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[6][12]_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 27 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[6][12]_i_2_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.628 | TNS=-271.360 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_4_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_4_comp.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_14_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.614 | TNS=-271.262 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_3_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_3_comp.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_12_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.609 | TNS=-270.975 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[6][12]_i_7_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 27 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[6][12]_i_3_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.573 | TNS=-271.141 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[6][12]_i_8_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 27 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[6][12]_i_4_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.571 | TNS=-269.840 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[22][17]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][17]_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][17]_i_6_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][17]_i_6_comp.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][17]_i_2_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.520 | TNS=-269.026 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[6][12]_i_2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[6][16]_i_12_n_5. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 23 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[6][16]_i_26_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.519 | TNS=-268.363 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 23 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][25]_i_7_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.489 | TNS=-268.270 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[23]_20[26]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[23][24]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[23][20]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_6_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_6_comp.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_2_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.488 | TNS=-266.926 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][17]_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][17]_i_3_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][17]_i_3_comp.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][17]_i_11_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.485 | TNS=-266.700 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 23 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][25]_i_9_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.481 | TNS=-266.688 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][17]_i_2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][17]_i_2_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][17]_i_2_comp_2.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][17]_i_10_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.469 | TNS=-266.226 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[6][16]_i_26_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[6][12]_i_12_n_5. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[6][4]_i_2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 14 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[6][4]_i_4_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.439 | TNS=-262.466 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][17]_i_2_n_0_repN_1. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[22][21]_i_15_n_5. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_24_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[22][17]_i_14_n_4. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[22][13]_i_11_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 11 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][13]_i_17_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.438 | TNS=-261.211 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[6]_7[25]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[6][24]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[6][20]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[6][16]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[6][12]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][12]_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][12]_i_2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[6][16]_i_12_n_5. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 23 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][16]_i_26_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.394 | TNS=-259.363 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[24]_21[28]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[24][27]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[24][23]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[24][19]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[24][19]_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[24][19]_i_6_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[24][19]_i_6_comp.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[24][19]_i_2_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.351 | TNS=-258.922 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][13]_i_16_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-81] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[6]. Replicated 7 times.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[6]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.334 | TNS=-232.473 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[23]_20[26]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[23][24]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][24]_i_9_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][24]_i_5_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][24]_i_5_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][24]_i_5_comp.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][24]_i_15_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.306 | TNS=-232.273 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][16]_i_26_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[6][12]_i_12_n_5. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[6][4]_i_2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 14 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][4]_i_4_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.300 | TNS=-229.686 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[24]_21[28]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[24][27]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[24][23]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[24][19]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[24][19]_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[24][19]_i_6_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[24][19]_i_6_comp.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[24][19]_i_2_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.292 | TNS=-229.578 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][13]_i_17_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-81] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[8]. Replicated 4 times.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[8]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.288 | TNS=-212.439 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[24][19]_i_2_n_0_repN_1. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[24][23]_i_11_n_7. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[24][19]_i_13_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[24][15]_i_13_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[24][15]_i_15_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[24][11]_i_11_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 12 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[24][11]_i_19_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.284 | TNS=-208.834 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[23][20]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_3_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_3_comp.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_11_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.277 | TNS=-207.713 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[22]_19[27]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[22][25]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 23 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][25]_i_9_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.254 | TNS=-207.581 |
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][24]_i_15_n_0.  Re-placed instance adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][24]_i_15
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][24]_i_15_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.233 | TNS=-207.357 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[22][21]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_3_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_3_comp.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_12_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.226 | TNS=-207.325 |
+INFO: [Physopt 32-134] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][24]_i_15_n_0. Rewiring did not optimize the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][24]_i_15_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[23][24]_i_12_n_5. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[23][20]_i_14_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[23][16]_i_14_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[23][16]_i_16_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][16]_i_33_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-81] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[8]. Replicated 1 times.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[8]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.225 | TNS=-204.724 |
+INFO: [Physopt 32-571] Net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[8] was not replicated.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 11 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[8]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.223 | TNS=-205.451 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_2_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_2_comp.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_11_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.203 | TNS=-205.311 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[22][17]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][17]_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][17]_i_6_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][17]_i_6_comp.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][17]_i_2_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.196 | TNS=-205.233 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][17]_i_2_n_0_repN. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][17]_i_2_n_0_repN. Critical path length was reduced through logic transformation on cell adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][17]_i_2_comp_1.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_16_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.187 | TNS=-204.254 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[21]_18[27]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[21][26]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[21][22]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[21][18]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[21][14]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[21][14]_i_5_n_0.  Re-placed instance adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[21][14]_i_5
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[21][14]_i_5_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.169 | TNS=-199.229 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][25]_i_9_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][25]_i_9_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][25]_i_9_comp.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][25]_i_5_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.154 | TNS=-199.175 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 26 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_8_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.151 | TNS=-198.431 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 26 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_9_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.146 | TNS=-198.298 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 14 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][12]_i_23_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.132 | TNS=-197.542 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_8_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_8_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_8_comp.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_12_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.126 | TNS=-197.344 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 23 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][24]_i_8_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.110 | TNS=-197.266 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][25]_i_8_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][25]_i_15_n_0.  Re-placed instance adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][25]_i_15
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][25]_i_15_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.102 | TNS=-197.233 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[23][12]_i_13_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 14 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][12]_i_20_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.099 | TNS=-194.909 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[22][25]_i_11_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[22][21]_i_15_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[22][28]_i_13_n_7. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[22][17]_i_14_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[22][13]_i_11_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 14 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[22][13]_i_17_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.095 | TNS=-192.768 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[23]_20[28]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 25 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][28]_i_7_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.092 | TNS=-192.706 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 23 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][24]_i_6_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.092 | TNS=-192.666 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[6][3]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 7 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][3]_i_2_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.082 | TNS=-191.730 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 23 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][24]_i_7_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.053 | TNS=-191.594 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 12 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[24][11]_i_17_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.048 | TNS=-191.315 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_8_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_8_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_8_comp.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_11_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.040 | TNS=-191.235 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_4_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_4_comp.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_15_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.038 | TNS=-191.106 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[24][15]_i_31_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-81] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/data_out[8]. Replicated 5 times.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/data_out[8]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.035 | TNS=-190.413 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[23][24]_i_12_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[23][20]_i_14_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[23][16]_i_14_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[23][16]_i_16_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 14 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][16]_i_33_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.024 | TNS=-188.115 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][4]_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-81] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/data_out[6]. Replicated 6 times.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/data_out[6]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-1.023 | TNS=-178.617 |
+INFO: [Physopt 32-81] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/data_out[3]. Replicated 5 times.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/data_out[3]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.969 | TNS=-135.406 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[6][3]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 7 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[6][3]_i_2_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.965 | TNS=-135.325 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 14 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[6][4]_i_4_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.946 | TNS=-135.040 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[6][4]_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-81] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[3]. Replicated 6 times.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[3]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.924 | TNS=-111.262 |
+INFO: [Physopt 32-81] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[8]. Replicated 2 times.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[8]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.858 | TNS=-104.508 |
+INFO: [Physopt 32-81] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[9]. Replicated 4 times.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[9]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.792 | TNS=-75.266 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples_reg[23]_20[26]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples_reg[23][24]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples_reg[23][20]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 26 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_8_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.701 | TNS=-72.902 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/dma/U0/I_PRMRY_DATAMOVER/GEN_MM2S_FULL.I_MM2S_FULL_WRAPPER/GEN_INCLUDE_MM2S_SF.I_RD_SF/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/doutb[37]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net adcv3_i/axi_mem_intercon/s00_couplers/auto_us/inst/gen_upsizer.gen_full_upsizer.axi_upsizer_inst/USE_READ.gen_non_fifo_r_upsizer.read_data_inst/s_axi_rlast.  Re-placed instance adcv3_i/axi_mem_intercon/s00_couplers/auto_us/inst/gen_upsizer.gen_full_upsizer.axi_upsizer_inst/USE_READ.gen_non_fifo_r_upsizer.read_data_inst/s_axi_rlast_INST_0
+INFO: [Physopt 32-735] Processed net adcv3_i/axi_mem_intercon/s00_couplers/auto_us/inst/gen_upsizer.gen_full_upsizer.axi_upsizer_inst/USE_READ.gen_non_fifo_r_upsizer.read_data_inst/s_axi_rlast. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.560 | TNS=-72.456 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_9_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_9_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_9_comp.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_5_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.543 | TNS=-72.248 |
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_4_n_0.  Re-placed instance adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_4
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_4_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.521 | TNS=-71.822 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/samples_reg[23]_20[26]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/samples_reg[23][24]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/samples_reg[23][20]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/samples_reg[23][16]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/samples[23][16]_i_7_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/samples[23][16]_i_3_n_0.  Re-placed instance adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/samples[23][16]_i_3
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/samples[23][16]_i_3_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.498 | TNS=-67.637 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 14 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[24][15]_i_32_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.497 | TNS=-66.710 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_8_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_8_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_8_comp.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_4_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.497 | TNS=-66.676 |
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_5_n_0.  Re-placed instance adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_5
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_5_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.491 | TNS=-66.520 |
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_1/anchor/inst/buffer1_reg[564]_458[11].  Re-placed instance adcv3_i/adc_1/anchor/inst/buffer1_reg[564][11]
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/anchor/inst/buffer1_reg[564]_458[11]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.491 | TNS=-66.233 |
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_1/anchor/inst/buffer1_reg[564]_458[14].  Re-placed instance adcv3_i/adc_1/anchor/inst/buffer1_reg[564][14]
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/anchor/inst/buffer1_reg[564]_458[14]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.491 | TNS=-65.946 |
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_1/anchor/inst/buffer1_reg[564]_458[15].  Re-placed instance adcv3_i/adc_1/anchor/inst/buffer1_reg[564][15]
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/anchor/inst/buffer1_reg[564]_458[15]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.491 | TNS=-65.659 |
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_1/anchor/inst/buffer1_reg[564]_458[5].  Re-placed instance adcv3_i/adc_1/anchor/inst/buffer1_reg[564][5]
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/anchor/inst/buffer1_reg[564]_458[5]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.491 | TNS=-65.372 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/anchor/inst/buffer1_reg[564]_458[6]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-81] Processed net adcv3_i/adc_1/anchor/inst/buffer1[759][15]_i_2_n_0. Replicated 3 times.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/anchor/inst/buffer1[759][15]_i_2_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.490 | TNS=-44.595 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_7_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_7_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_7_comp.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_3_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.486 | TNS=-44.185 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim4_0/inst/fir_filter_inst/samples_reg[16]_12[27]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim4_0/inst/fir_filter_inst/samples_reg[16][25]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 28 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim4_0/inst/fir_filter_inst/samples[16][25]_i_7_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.484 | TNS=-42.773 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples_reg[24]_21[28]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_8_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_15_n_0.  Re-placed instance adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_15
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_15_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.478 | TNS=-41.659 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/dma/U0/I_PRMRY_DATAMOVER/GEN_MM2S_FULL.I_MM2S_FULL_WRAPPER/GEN_INCLUDE_MM2S_SF.I_RD_SF/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/doutb[37]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 13 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/axi_mem_intercon/s00_couplers/auto_us/inst/gen_upsizer.gen_full_upsizer.axi_upsizer_inst/USE_READ.gen_non_fifo_r_upsizer.read_data_inst/s_axi_rlast. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.475 | TNS=-41.249 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[6]_7[25]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[6][12]_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[6][12]_i_2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[6][16]_i_12_n_5. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[6][16]_i_26_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[6][12]_i_12_n_5. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 14 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[6][4]_i_4_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.458 | TNS=-38.559 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[6]_7[25]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][12]_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][12]_i_2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[6][16]_i_12_n_5. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][16]_i_26_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[6][12]_i_12_n_5. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][12]_i_22_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/data_out[9]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim4_0/inst/fir_filter_inst/data_out[9]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_1/Decim2_0/inst/fir_filter_inst/data_out[9].  Re-placed instance adcv3_i/adc_1/Decim2_0/inst/fir_filter_inst/data_out[9]_INST_0
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim2_0/inst/fir_filter_inst/data_out[9]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.437 | TNS=-36.064 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples_reg[23]_20[26]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 26 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_8_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.432 | TNS=-35.668 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[20]_17[25]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 26 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[20][19]_i_7_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.420 | TNS=-35.444 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 14 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][4]_i_3_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.414 | TNS=-35.002 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[24]_21[28]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 25 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[24][19]_i_6_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.413 | TNS=-34.093 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[23]_20[26]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 25 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_6_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.407 | TNS=-34.045 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_11_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[23][24]_i_12_n_7. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[23][16]_i_14_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 12 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][16]_i_32_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.405 | TNS=-33.949 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 22 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_3_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.400 | TNS=-33.558 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[20][19]_i_8_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[20][19]_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[20][19]_i_16_n_0.  Re-placed instance adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[20][19]_i_16
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[20][19]_i_16_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.399 | TNS=-33.167 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 12 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][16]_i_33_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.396 | TNS=-32.595 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/samples_reg[22]_19[27]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/samples[22][25]_i_8_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/samples[22][25]_i_15_n_0.  Re-placed instance adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/samples[22][25]_i_15
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/samples[22][25]_i_15_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.386 | TNS=-31.974 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][4]_i_5_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/data_out[5].  Re-placed instance adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/data_out[5]_INST_0
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/data_out[5]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.379 | TNS=-30.913 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_9_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_5_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_16_n_0.  Re-placed instance adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_16
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_16_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.375 | TNS=-30.877 |
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_15_n_0.  Re-placed instance adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_15
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_15_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.374 | TNS=-30.713 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/samples_reg[24]_21[28]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_11_n_0.  Re-placed instance adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_11
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_11_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.358 | TNS=-28.292 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_15_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples_reg[24][19]_i_13_n_5. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples_reg[24][15]_i_13_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 12 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[24][11]_i_19_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.357 | TNS=-26.935 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 22 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_2_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.346 | TNS=-25.959 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][16]_i_33_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[8]_repN_5.  Re-placed instance adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[8]_INST_0_replica_5
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[8]_repN_5. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.342 | TNS=-25.549 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[20][19]_i_7_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[20][19]_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[20][19]_i_15_n_0.  Re-placed instance adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[20][19]_i_15
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[20][19]_i_15_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.314 | TNS=-24.789 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[22]_19[27]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 25 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][17]_i_6_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.313 | TNS=-24.522 |
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[24][19]_i_9_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[24][19]_i_5_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[24][19]_i_16_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[24][19]_i_13_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[24][15]_i_13_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 14 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[24][15]_i_32_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.305 | TNS=-24.154 |
+INFO: [Common 17-14] Message 'Physopt 32-619' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][16]_i_32_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[9]_repN.  Re-placed instance adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[9]_INST_0_replica
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[9]_repN. Optimization improves timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][25]_i_2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[22][28]_i_9_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][21]_i_24_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[22][17]_i_14_n_4. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 10 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[22][4]_i_2_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim4_0/inst/fir_filter_inst/samples_reg[16]_12[27]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 28 pins.
+INFO: [Physopt 32-735] Processed net adcv3_i/adc_0/Decim4_0/inst/fir_filter_inst/samples[16][25]_i_7_n_0. Optimization improves timing on the net.
+INFO: [Common 17-14] Message 'Physopt 32-735' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][4]_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/data_out[3]_repN.  Re-placed instance adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/data_out[3]_INST_0_replica
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[23]_20[26]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 26 pins.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 9 pins.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_1/anchor/inst/buffer1_reg[330]_688[9].  Re-placed instance adcv3_i/adc_1/anchor/inst/buffer1_reg[330][9]
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/data_out[5].  Re-placed instance adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/data_out[5]_INST_0
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[6][4]_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[3]_repN.  Re-placed instance adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[3]_INST_0_replica
+INFO: [Physopt 32-663] Processed net adcv3_i/axi_mem_intercon/s03_couplers/auto_us/inst/gen_upsizer.gen_full_upsizer.axi_upsizer_inst/USE_WRITE.gen_non_fifo_w_upsizer.write_data_inst/m_axi_wdata[49].  Re-placed instance adcv3_i/axi_mem_intercon/s03_couplers/auto_us/inst/gen_upsizer.gen_full_upsizer.axi_upsizer_inst/USE_WRITE.gen_non_fifo_w_upsizer.write_data_inst/WORD_LANE[1].USE_ALWAYS_PACKER.BYTE_LANE[2].USE_RTL_DATA.USE_REGISTER.M_AXI_WDATA_I_reg[49]
+INFO: [Physopt 32-663] Processed net adcv3_i/axi_mem_intercon/s03_couplers/auto_us/inst/gen_upsizer.gen_full_upsizer.axi_upsizer_inst/USE_WRITE.gen_non_fifo_w_upsizer.write_data_inst/m_axi_wdata[53].  Re-placed instance adcv3_i/axi_mem_intercon/s03_couplers/auto_us/inst/gen_upsizer.gen_full_upsizer.axi_upsizer_inst/USE_WRITE.gen_non_fifo_w_upsizer.write_data_inst/WORD_LANE[1].USE_ALWAYS_PACKER.BYTE_LANE[2].USE_RTL_DATA.USE_REGISTER.M_AXI_WDATA_I_reg[53]
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/data_out[6]_repN.  Re-placed instance adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/data_out[6]_INST_0_replica
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[7]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim4_0/inst/fir_filter_inst/data_out[7]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_0/Decim2_0/inst/fir_filter_inst/data_out[7].  Re-placed instance adcv3_i/adc_0/Decim2_0/inst/fir_filter_inst/data_out[7]_INST_0
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 22 pins.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/data_out[6]_repN.  Re-placed instance adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/data_out[6]_INST_0_replica
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 26 pins.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[6]_repN_1.  Re-placed instance adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[6]_INST_0_replica_1
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[8]_repN_5.  Re-placed instance adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/data_out[8]_INST_0_replica_5
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/data_out[3]_repN. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim4_0/inst/fir_filter_inst/data_out[3]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim2_0/inst/fir_filter_inst/data_out[3]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/p_161_out[25]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/PmodAD1_0/inst/data_b[3]. Optimizations did not improve timing on the net.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.155 . Memory (MB): peak = 3295.180 ; gain = 0.000
+Phase 3 Critical Path Optimization | Checksum: 17844ff5f
+
+Time (s): cpu = 00:00:07 ; elapsed = 00:00:14 . Memory (MB): peak = 3295.180 ; gain = 6.000
+
+Phase 4 Critical Path Optimization
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[6]_7[25]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[6][24]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[6][20]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[6][16]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[6][12]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][12]_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][12]_i_2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[6][16]_i_12_n_5. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][16]_i_26_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[6][12]_i_12_n_5. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[6][4]_i_2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][4]_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][4]_i_4_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][4]_i_4_comp.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples_reg[23]_20[26]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples_reg[23][24]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples_reg[23][20]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_8_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_8_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[23][20]_i_8_comp_1.
+INFO: [Physopt 32-663] Processed net adcv3_i/axi_mem_intercon/s03_couplers/auto_us/inst/gen_upsizer.gen_full_upsizer.axi_upsizer_inst/USE_WRITE.gen_non_fifo_w_upsizer.write_data_inst/m_axi_wdata[48].  Re-placed instance adcv3_i/axi_mem_intercon/s03_couplers/auto_us/inst/gen_upsizer.gen_full_upsizer.axi_upsizer_inst/USE_WRITE.gen_non_fifo_w_upsizer.write_data_inst/WORD_LANE[1].USE_ALWAYS_PACKER.BYTE_LANE[2].USE_RTL_DATA.USE_REGISTER.M_AXI_WDATA_I_reg[48]
+INFO: [Physopt 32-663] Processed net adcv3_i/axi_mem_intercon/s03_couplers/auto_us/inst/gen_upsizer.gen_full_upsizer.axi_upsizer_inst/USE_WRITE.gen_non_fifo_w_upsizer.write_data_inst/m_axi_wdata[50].  Re-placed instance adcv3_i/axi_mem_intercon/s03_couplers/auto_us/inst/gen_upsizer.gen_full_upsizer.axi_upsizer_inst/USE_WRITE.gen_non_fifo_w_upsizer.write_data_inst/WORD_LANE[1].USE_ALWAYS_PACKER.BYTE_LANE[2].USE_RTL_DATA.USE_REGISTER.M_AXI_WDATA_I_reg[50]
+INFO: [Physopt 32-663] Processed net adcv3_i/axi_mem_intercon/s03_couplers/auto_us/inst/gen_upsizer.gen_full_upsizer.axi_upsizer_inst/USE_WRITE.gen_non_fifo_w_upsizer.write_data_inst/m_axi_wdata[52].  Re-placed instance adcv3_i/axi_mem_intercon/s03_couplers/auto_us/inst/gen_upsizer.gen_full_upsizer.axi_upsizer_inst/USE_WRITE.gen_non_fifo_w_upsizer.write_data_inst/WORD_LANE[1].USE_ALWAYS_PACKER.BYTE_LANE[2].USE_RTL_DATA.USE_REGISTER.M_AXI_WDATA_I_reg[52]
+INFO: [Physopt 32-663] Processed net adcv3_i/axi_mem_intercon/s03_couplers/auto_us/inst/gen_upsizer.gen_full_upsizer.axi_upsizer_inst/USE_WRITE.gen_non_fifo_w_upsizer.write_data_inst/m_axi_wdata[55].  Re-placed instance adcv3_i/axi_mem_intercon/s03_couplers/auto_us/inst/gen_upsizer.gen_full_upsizer.axi_upsizer_inst/USE_WRITE.gen_non_fifo_w_upsizer.write_data_inst/WORD_LANE[1].USE_ALWAYS_PACKER.BYTE_LANE[2].USE_RTL_DATA.USE_REGISTER.M_AXI_WDATA_I_reg[55]
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[7]_8[25]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 23 pins.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[23]_20[26]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[23][24]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[23][20]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_3_n_0. Critical path length was reduced through logic transformation on cell adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_3_comp.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[23]_20[26]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[23][24]_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][24]_i_9_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 19 pins.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[6][4]_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-81] Processed net adcv3_i/adc_1/Decim5_1/inst/fir_filter_inst/data_out[7]. Replicated 1 times.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/anchor/inst/buffer1_reg[467]_551[11]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_1/anchor/inst/buffer1[505][15]_i_2_n_0.  Re-placed instance adcv3_i/adc_1/anchor/inst/buffer1[505][15]_i_2
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples_reg[23]_20[26]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_5_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_16_n_0.  Re-placed instance adcv3_i/adc_0/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_16
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[23]_20[26]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_9_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_5_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples[23][20]_i_16_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[23][20]_i_14_n_5. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_1/Decim5_0/inst/fir_filter_inst/samples_reg[23][16]_i_14_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 14 pins.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples_reg[24]_21[28]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_8_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[24][19]_i_15_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples_reg[24][19]_i_13_n_5. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples_reg[24][15]_i_13_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/samples[24][11]_i_19_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim4_0/inst/fir_filter_inst/data_out[6]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net adcv3_i/adc_0/Decim2_0/inst/fir_filter_inst/data_out[6].  Re-placed instance adcv3_i/adc_0/Decim2_0/inst/fir_filter_inst/data_out[6]_INST_0
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim2_0/inst/fir_filter_inst/data_out[6]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim5_1/inst/fir_filter_inst/p_147_out[28]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net adcv3_i/adc_0/Decim2_0/inst/fir_filter_inst/filtered_data[6]. Optimizations did not improve timing on the net.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.066 . Memory (MB): peak = 3295.180 ; gain = 0.000
+Phase 4 Critical Path Optimization | Checksum: c134d58c
+
+Time (s): cpu = 00:00:07 ; elapsed = 00:00:15 . Memory (MB): peak = 3295.180 ; gain = 6.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 3295.180 ; gain = 0.000
+INFO: [Physopt 32-603] Post Physical Optimization Timing Summary | WNS=-0.198 | TNS=-13.456 |
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization   |  WNS Gain (ns)  |  TNS Gain (ns)  |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+|  DSP Register   |          0.000  |          0.000  |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Critical Path  |          1.516  |        259.642  |           44  |              0  |                   129  |           0  |           2  |  00:00:12  |
+|  Total          |          1.516  |        259.642  |           44  |              0  |                   129  |           0  |           3  |  00:00:12  |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 3295.180 ; gain = 0.000
+Ending Physical Synthesis Task | Checksum: 1c5ed954a
+
+Time (s): cpu = 00:00:07 ; elapsed = 00:00:15 . Memory (MB): peak = 3295.180 ; gain = 6.000
+INFO: [Common 17-83] Releasing license: Implementation
+711 Infos, 69 Warnings, 10 Critical Warnings and 0 Errors encountered.
+phys_opt_design completed successfully
+phys_opt_design: Time (s): cpu = 00:00:10 ; elapsed = 00:00:22 . Memory (MB): peak = 3295.180 ; gain = 141.828
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.064 . Memory (MB): peak = 3295.180 ; gain = 0.000
+Wrote PlaceDB: Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 3295.180 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3295.180 ; gain = 0.000
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.051 . Memory (MB): peak = 3295.180 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.060 . Memory (MB): peak = 3295.180 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 3295.180 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 3295.180 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.runs/impl_1/adcv3_wrapper_physopt.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 3295.180 ; gain = 0.000
+Command: route_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+Running DRC as a precondition to command route_design
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+
+
+Starting Routing Task
+INFO: [Route 35-254] Multithreading enabled for route_design using a maximum of 8 CPUs
+
+Phase 1 Build RT Design
+Checksum: PlaceDB: 7c2a1d9f ConstDB: 0 ShapeSum: dfb3895f RouteDB: 15f972f0
+Post Restoration Checksum: NetGraph: 26cbfdb | NumContArr: 7fd45ebc | Constraints: c2a8fa9d | Timing: c2a8fa9d
+Phase 1 Build RT Design | Checksum: 2079313d1
+
+Time (s): cpu = 00:00:07 ; elapsed = 00:00:16 . Memory (MB): peak = 3307.609 ; gain = 12.430
+
+Phase 2 Router Initialization
+
+Phase 2.1 Fix Topology Constraints
+Phase 2.1 Fix Topology Constraints | Checksum: 2079313d1
+
+Time (s): cpu = 00:00:07 ; elapsed = 00:00:16 . Memory (MB): peak = 3307.609 ; gain = 12.430
+
+Phase 2.2 Pre Route Cleanup
+Phase 2.2 Pre Route Cleanup | Checksum: 2079313d1
+
+Time (s): cpu = 00:00:07 ; elapsed = 00:00:16 . Memory (MB): peak = 3307.609 ; gain = 12.430
+ Number of Nodes with overlaps = 0
+
+Phase 2.3 Update Timing
+Phase 2.3 Update Timing | Checksum: 2d02f9956
+
+Time (s): cpu = 00:00:10 ; elapsed = 00:00:25 . Memory (MB): peak = 3327.629 ; gain = 32.449
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.139 | TNS=-0.479 | WHS=-0.281 | THS=-160.644|
+
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 0 %
+  Global Horizontal Routing Utilization  = 0 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 70603
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 70603
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+Phase 2 Router Initialization | Checksum: 26bb911e1
+
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:29 . Memory (MB): peak = 3327.629 ; gain = 32.449
+
+Phase 3 Global Routing
+Phase 3 Global Routing | Checksum: 26bb911e1
+
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:29 . Memory (MB): peak = 3327.629 ; gain = 32.449
+
+Phase 4 Initial Routing
+
+Phase 4.1 Initial Net Routing Pass
+Phase 4.1 Initial Net Routing Pass | Checksum: 32aff37ba
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:34 . Memory (MB): peak = 3382.641 ; gain = 87.461
+Phase 4 Initial Routing | Checksum: 32aff37ba
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:34 . Memory (MB): peak = 3382.641 ; gain = 87.461
+
+Phase 5 Rip-up And Reroute
+
+Phase 5.1 Global Iteration 0
+ Number of Nodes with overlaps = 16794
+ Number of Nodes with overlaps = 3501
+ Number of Nodes with overlaps = 1110
+ Number of Nodes with overlaps = 339
+ Number of Nodes with overlaps = 111
+ Number of Nodes with overlaps = 34
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.559 | TNS=-37.939| WHS=N/A    | THS=N/A    |
+
+Phase 5.1 Global Iteration 0 | Checksum: 2cc73e6b0
+
+Time (s): cpu = 00:00:36 ; elapsed = 00:01:08 . Memory (MB): peak = 3462.863 ; gain = 167.684
+
+Phase 5.2 Global Iteration 1
+ Number of Nodes with overlaps = 1601
+ Number of Nodes with overlaps = 317
+ Number of Nodes with overlaps = 107
+ Number of Nodes with overlaps = 65
+ Number of Nodes with overlaps = 23
+ Number of Nodes with overlaps = 8
+ Number of Nodes with overlaps = 5
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.564 | TNS=-22.243| WHS=N/A    | THS=N/A    |
+
+Phase 5.2 Global Iteration 1 | Checksum: 1cd4cc461
+
+Time (s): cpu = 00:00:41 ; elapsed = 00:01:19 . Memory (MB): peak = 3462.863 ; gain = 167.684
+Phase 5 Rip-up And Reroute | Checksum: 1cd4cc461
+
+Time (s): cpu = 00:00:41 ; elapsed = 00:01:19 . Memory (MB): peak = 3462.863 ; gain = 167.684
+
+Phase 6 Delay and Skew Optimization
+
+Phase 6.1 Delay CleanUp
+
+Phase 6.1.1 Update Timing
+Phase 6.1.1 Update Timing | Checksum: 2139ba874
+
+Time (s): cpu = 00:00:43 ; elapsed = 00:01:22 . Memory (MB): peak = 3462.863 ; gain = 167.684
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.545 | TNS=-29.467| WHS=N/A    | THS=N/A    |
+
+ Number of Nodes with overlaps = 0
+Phase 6.1 Delay CleanUp | Checksum: 1caf7750c
+
+Time (s): cpu = 00:00:44 ; elapsed = 00:01:23 . Memory (MB): peak = 3462.863 ; gain = 167.684
+
+Phase 6.2 Clock Skew Optimization
+Phase 6.2 Clock Skew Optimization | Checksum: 1caf7750c
+
+Time (s): cpu = 00:00:44 ; elapsed = 00:01:23 . Memory (MB): peak = 3462.863 ; gain = 167.684
+Phase 6 Delay and Skew Optimization | Checksum: 1caf7750c
+
+Time (s): cpu = 00:00:44 ; elapsed = 00:01:23 . Memory (MB): peak = 3462.863 ; gain = 167.684
+
+Phase 7 Post Hold Fix
+
+Phase 7.1 Hold Fix Iter
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.505 | TNS=-26.050| WHS=0.012  | THS=0.000  |
+
+Phase 7.1 Hold Fix Iter | Checksum: 24a823d79
+
+Time (s): cpu = 00:00:48 ; elapsed = 00:01:27 . Memory (MB): peak = 3462.863 ; gain = 167.684
+Phase 7 Post Hold Fix | Checksum: 24a823d79
+
+Time (s): cpu = 00:00:48 ; elapsed = 00:01:27 . Memory (MB): peak = 3462.863 ; gain = 167.684
+
+Phase 8 Route finalize
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 30.1942 %
+  Global Horizontal Routing Utilization  = 38.0161 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 0
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 0
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+
+--GLOBAL Congestion:
+Utilization threshold used for congestion level computation: 0.85
+Congestion Report
+North Dir 1x1 Area, Max Cong = 96.3964%, Congestion bounded by tiles (Lower Left Tile -> Upper Right Tile):
+   INT_L_X40Y110 -> INT_L_X40Y110
+   INT_R_X41Y105 -> INT_R_X41Y105
+   INT_L_X38Y104 -> INT_L_X38Y104
+   INT_L_X40Y101 -> INT_L_X40Y101
+   INT_R_X37Y96 -> INT_R_X37Y96
+South Dir 1x1 Area, Max Cong = 97.2973%, Congestion bounded by tiles (Lower Left Tile -> Upper Right Tile):
+   INT_R_X37Y121 -> INT_R_X37Y121
+   INT_L_X32Y120 -> INT_L_X32Y120
+   INT_R_X39Y120 -> INT_R_X39Y120
+   INT_L_X34Y116 -> INT_L_X34Y116
+   INT_R_X35Y116 -> INT_R_X35Y116
+East Dir 1x1 Area, Max Cong = 94.1176%, Congestion bounded by tiles (Lower Left Tile -> Upper Right Tile):
+   INT_R_X41Y142 -> INT_R_X41Y142
+   INT_R_X55Y128 -> INT_R_X55Y128
+   INT_L_X38Y123 -> INT_L_X38Y123
+   INT_L_X52Y120 -> INT_L_X52Y120
+   INT_L_X38Y119 -> INT_L_X38Y119
+West Dir 2x2 Area, Max Cong = 87.8677%, Congestion bounded by tiles (Lower Left Tile -> Upper Right Tile):
+   INT_L_X38Y28 -> INT_R_X39Y29
+   INT_L_X32Y26 -> INT_R_X33Y27
+   INT_L_X42Y26 -> INT_R_X43Y27
+   INT_L_X38Y22 -> INT_R_X39Y23
+
+------------------------------
+Reporting congestion hotspots
+------------------------------
+Direction: North
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 1 Aspect Ratio: 0.5 Sparse Ratio: 0.5
+Direction: South
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 1 Aspect Ratio: 0.5 Sparse Ratio: 0.5
+Direction: East
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 1 Aspect Ratio: 0.666667 Sparse Ratio: 1
+Direction: West
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 2 Aspect Ratio: 1 Sparse Ratio: 2.125
+
+Phase 8 Route finalize | Checksum: 24a823d79
+
+Time (s): cpu = 00:00:49 ; elapsed = 00:01:27 . Memory (MB): peak = 3462.863 ; gain = 167.684
+
+Phase 9 Verifying routed nets
+
+ Verification completed successfully
+Phase 9 Verifying routed nets | Checksum: 24a823d79
+
+Time (s): cpu = 00:00:49 ; elapsed = 00:01:28 . Memory (MB): peak = 3462.863 ; gain = 167.684
+
+Phase 10 Depositing Routes
+Phase 10 Depositing Routes | Checksum: 2bd192305
+
+Time (s): cpu = 00:00:53 ; elapsed = 00:01:31 . Memory (MB): peak = 3462.863 ; gain = 167.684
+
+Phase 11 Post Process Routing
+Phase 11 Post Process Routing | Checksum: 2bd192305
+
+Time (s): cpu = 00:00:54 ; elapsed = 00:01:32 . Memory (MB): peak = 3462.863 ; gain = 167.684
+
+Phase 12 Post Router Timing
+INFO: [Route 35-57] Estimated Timing Summary | WNS=-0.505 | TNS=-26.050| WHS=0.012  | THS=0.000  |
+
+WARNING: [Route 35-328] Router estimated timing not met.
+Resolution: For a complete and accurate timing signoff, report_timing_summary must be run after route_design. Alternatively, route_design can be run with the -timing_summary option to enable a complete timing signoff at the end of route_design.
+Phase 12 Post Router Timing | Checksum: 2bd192305
+
+Time (s): cpu = 00:00:54 ; elapsed = 00:01:32 . Memory (MB): peak = 3462.863 ; gain = 167.684
+Total Elapsed time in route_design: 91.651 secs
+
+Phase 13 Post-Route Event Processing
+Phase 13 Post-Route Event Processing | Checksum: 1d0c117ce
+
+Time (s): cpu = 00:00:54 ; elapsed = 00:01:32 . Memory (MB): peak = 3462.863 ; gain = 167.684
+INFO: [Route 35-16] Router Completed Successfully
+Ending Routing Task | Checksum: 1d0c117ce
+
+Time (s): cpu = 00:00:55 ; elapsed = 00:01:33 . Memory (MB): peak = 3462.863 ; gain = 167.684
+
+Routing Is Done.
+INFO: [Common 17-83] Releasing license: Implementation
+729 Infos, 70 Warnings, 10 Critical Warnings and 0 Errors encountered.
+route_design completed successfully
+route_design: Time (s): cpu = 00:00:57 ; elapsed = 00:01:36 . Memory (MB): peak = 3462.863 ; gain = 167.684
+INFO: [Vivado 12-24828] Executing command : report_drc -file adcv3_wrapper_drc_routed.rpt -pb adcv3_wrapper_drc_routed.pb -rpx adcv3_wrapper_drc_routed.rpx
+Command: report_drc -file adcv3_wrapper_drc_routed.rpt -pb adcv3_wrapper_drc_routed.pb -rpx adcv3_wrapper_drc_routed.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.runs/impl_1/adcv3_wrapper_drc_routed.rpt.
+report_drc completed successfully
+report_drc: Time (s): cpu = 00:00:12 ; elapsed = 00:00:08 . Memory (MB): peak = 3462.863 ; gain = 0.000
+INFO: [Vivado 12-24828] Executing command : report_methodology -file adcv3_wrapper_methodology_drc_routed.rpt -pb adcv3_wrapper_methodology_drc_routed.pb -rpx adcv3_wrapper_methodology_drc_routed.rpx
+Command: report_methodology -file adcv3_wrapper_methodology_drc_routed.rpt -pb adcv3_wrapper_methodology_drc_routed.pb -rpx adcv3_wrapper_methodology_drc_routed.rpx
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [DRC 23-133] Running Methodology with 2 threads
+INFO: [Vivado_Tcl 2-1520] The results of Report Methodology are in file D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.runs/impl_1/adcv3_wrapper_methodology_drc_routed.rpt.
+report_methodology completed successfully
+report_drc: Time (s): cpu = 00:00:29 ; elapsed = 00:00:27 . Memory (MB): peak = 3648.672 ; gain = 185.809
+INFO: [Vivado 12-24828] Executing command : report_timing_summary -max_paths 10 -report_unconstrained -file adcv3_wrapper_timing_summary_routed.rpt -pb adcv3_wrapper_timing_summary_routed.pb -rpx adcv3_wrapper_timing_summary_routed.rpx -warn_on_violation 
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
+report_timing_summary: Time (s): cpu = 00:00:06 ; elapsed = 00:00:12 . Memory (MB): peak = 3661.453 ; gain = 12.781
+INFO: [Vivado 12-24838] Running report commands "report_incremental_reuse, report_route_status" in parallel.
+Running report generation with 2 threads.
+INFO: [Vivado 12-24828] Executing command : report_incremental_reuse -file adcv3_wrapper_incremental_reuse_routed.rpt
+INFO: [Vivado_Tcl 4-1062] Incremental flow is disabled. No incremental reuse Info to report.
+INFO: [Vivado 12-24828] Executing command : report_route_status -file adcv3_wrapper_route_status.rpt -pb adcv3_wrapper_route_status.pb
+INFO: [Vivado 12-24828] Executing command : report_power -file adcv3_wrapper_power_routed.rpt -pb adcv3_wrapper_power_summary_routed.pb -rpx adcv3_wrapper_power_routed.rpx
+Command: report_power -file adcv3_wrapper_power_routed.rpt -pb adcv3_wrapper_power_summary_routed.pb -rpx adcv3_wrapper_power_routed.rpx
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+WARNING: [Power 33-332] Found switching activity that implies high-fanout reset nets being asserted for excessive periods of time which may result in inaccurate power analysis.
+Resolution: To review and fix problems, please run Power Constraints Advisor in the GUI from Tools > Power Constraints Advisor or run report_power with the -advisory option to generate a text report.
+746 Infos, 71 Warnings, 11 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+report_power: Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 3771.812 ; gain = 107.223
+INFO: [Vivado 12-24828] Executing command : report_clock_utilization -file adcv3_wrapper_clock_utilization_routed.rpt
+WARNING: [Device 21-9320] Failed to find the Oracle tile group with name 'HSR_BOUNDARY_TOP'. This is required for Clock regions and Virtual grid.
+WARNING: [Device 21-2174] Failed to initialize Virtual grid.
+INFO: [Vivado 12-24828] Executing command : report_bus_skew -warn_on_violation -file adcv3_wrapper_bus_skew_routed.rpt -pb adcv3_wrapper_bus_skew_routed.pb -rpx adcv3_wrapper_bus_skew_routed.rpx
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+generate_parallel_reports: Time (s): cpu = 00:00:58 ; elapsed = 00:01:00 . Memory (MB): peak = 3771.812 ; gain = 308.949
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Write ShapeDB Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.120 . Memory (MB): peak = 3777.938 ; gain = 6.125
+Wrote PlaceDB: Time (s): cpu = 00:00:08 ; elapsed = 00:00:05 . Memory (MB): peak = 3792.691 ; gain = 20.879
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3792.691 ; gain = 0.000
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.833 . Memory (MB): peak = 3792.691 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.095 . Memory (MB): peak = 3792.691 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 3792.691 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:08 ; elapsed = 00:00:06 . Memory (MB): peak = 3792.691 ; gain = 20.879
+INFO: [Common 17-1381] The checkpoint 'D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.runs/impl_1/adcv3_wrapper_routed.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 3792.691 ; gain = 20.879
+INFO: [Memdata 28-167] Found XPM memory block adcv3_i/adc_1/dma/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_XD_FIFO/NON_BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst with a P_MEMORY_PRIMITIVE property set to auto. A value of block is required. You will not be able to use the updatemem program to update the bitstream with new data for the adcv3_i/adc_1/dma/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_XD_FIFO/NON_BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst block.
+INFO: [Memdata 28-208] The XPM instance: <adcv3_i/adc_1/dma/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <adcv3_i/adc_1/dma>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-208] The XPM instance: <adcv3_i/adc_1/dma/U0/I_PRMRY_DATAMOVER/GEN_MM2S_FULL.I_MM2S_FULL_WRAPPER/GEN_INCLUDE_MM2S_SF.I_RD_SF/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <adcv3_i/adc_1/dma>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-167] Found XPM memory block adcv3_i/adc_0/dma/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_XD_FIFO/NON_BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst with a P_MEMORY_PRIMITIVE property set to auto. A value of block is required. You will not be able to use the updatemem program to update the bitstream with new data for the adcv3_i/adc_0/dma/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_XD_FIFO/NON_BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst block.
+INFO: [Memdata 28-208] The XPM instance: <adcv3_i/adc_0/dma/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <adcv3_i/adc_0/dma>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-208] The XPM instance: <adcv3_i/adc_0/dma/U0/I_PRMRY_DATAMOVER/GEN_MM2S_FULL.I_MM2S_FULL_WRAPPER/GEN_INCLUDE_MM2S_SF.I_RD_SF/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <adcv3_i/adc_0/dma>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+Command: write_bitstream -force adcv3_wrapper.bit
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+Running DRC as a precondition to command write_bitstream
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+WARNING: [DRC BUFC-1] Input Buffer Connections: Input buffer ja_pin10_iobuf/IBUF has no loads. It is recommended to have an input buffer drive an internal load.
+WARNING: [DRC BUFC-1] Input Buffer Connections: Input buffer ja_pin1_iobuf/IBUF has no loads. It is recommended to have an input buffer drive an internal load.
+WARNING: [DRC BUFC-1] Input Buffer Connections: Input buffer ja_pin4_iobuf/IBUF has no loads. It is recommended to have an input buffer drive an internal load.
+WARNING: [DRC BUFC-1] Input Buffer Connections: Input buffer ja_pin7_iobuf/IBUF has no loads. It is recommended to have an input buffer drive an internal load.
+WARNING: [DRC BUFC-1] Input Buffer Connections: Input buffer ja_pin8_iobuf/IBUF has no loads. It is recommended to have an input buffer drive an internal load.
+WARNING: [DRC BUFC-1] Input Buffer Connections: Input buffer ja_pin9_iobuf/IBUF has no loads. It is recommended to have an input buffer drive an internal load.
+WARNING: [DRC PDCN-1569] LUT equation term check: Used physical LUT pin 'A2' of cell adcv3_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/gpregsm1.user_valid_i_1 (pin adcv3_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/gpregsm1.user_valid_i_1/I1) is not included in the LUT equation: 'O6=(A4)+((~A4)*(~A6)*A1)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+WARNING: [DRC PDCN-1569] LUT equation term check: Used physical LUT pin 'A3' of cell adcv3_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/gpregsm1.user_valid_i_1 (pin adcv3_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/gpregsm1.user_valid_i_1/I1) is not included in the LUT equation: 'O6=(A2)+((~A2)*(~A6)*A4)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+WARNING: [DRC PDCN-1569] LUT equation term check: Used physical LUT pin 'A3' of cell adcv3_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/gpregsm1.user_valid_i_1 (pin adcv3_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/gpregsm1.user_valid_i_1/I1) is not included in the LUT equation: 'O6=(A2)+((~A2)*(~A5)*A4)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+WARNING: [DRC RTSTAT-10] No routable loads: 33 net(s) have no routable loads. The problem bus(es) and/or net(s) are adcv3_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/aempty_fwft_i, adcv3_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/aempty_fwft_i, adcv3_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/aempty_fwft_i, adcv3_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/ngwrdrst.grst.rd_rst_reg[2:0], adcv3_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/ngwrdrst.grst.rd_rst_reg[2:0], adcv3_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/ngwrdrst.grst.rd_rst_reg[2:0], adcv3_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/ngwrdrst.grst.wr_rst_reg[2:0], adcv3_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/ngwrdrst.grst.wr_rst_reg[2:0], adcv3_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/ngwrdrst.grst.wr_rst_reg[2:0], adcv3_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwss.wsts/ram_afull_fb, adcv3_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwss.wsts/ram_afull_fb, adcv3_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwss.wsts/ram_afull_fb, adcv3_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwss.wsts/ram_afull_i, adcv3_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwss.wsts/ram_afull_i, adcv3_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwss.wsts/ram_afull_i... and (the first 15 of 21 listed).
+INFO: [Vivado 12-3199] DRC finished with 0 Errors, 10 Warnings
+INFO: [Vivado 12-3200] Please refer to the DRC report (report_drc) for more information.
+INFO: [Designutils 20-2272] Running write_bitstream with 2 threads.
+Loading data files...
+Loading site data...
+Loading route data...
+Processing options...
+Creating bitmap...
+Creating bitstream...
+Writing bitstream ./adcv3_wrapper.bit...
+INFO: [Vivado 12-1842] Bitgen Completed Successfully.
+INFO: [Project 1-1876] WebTalk data collection is mandatory when using a ULT device. To see the specific WebTalk data collected for your design, open the usage_statistics_webtalk.html or usage_statistics_webtalk.xml file in the implementation directory.
+INFO: [Common 17-83] Releasing license: Implementation
+767 Infos, 83 Warnings, 11 Critical Warnings and 0 Errors encountered.
+write_bitstream completed successfully
+write_bitstream: Time (s): cpu = 00:00:18 ; elapsed = 00:00:25 . Memory (MB): peak = 4315.336 ; gain = 522.645
+INFO: [Common 17-206] Exiting Vivado at Mon Jan 13 16:46:18 2025...

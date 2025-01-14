@@ -1,0 +1,295 @@
+
+*** Running vivado
+    with args -log adcv3_Decim2_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source adcv3_Decim2_0_0.tcl
+
+
+
+****** Vivado v2024.1.2 (64-bit)
+  **** SW Build 5164865 on Thu Sep  5 14:37:11 MDT 2024
+  **** IP Build 5164407 on Fri Sep  6 08:18:11 MDT 2024
+  **** SharedData Build 5164864 on Thu Sep 05 13:09:09 MDT 2024
+  **** Start of session at: Mon Jan 13 15:29:01 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source adcv3_Decim2_0_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:03 ; elapsed = 00:00:07 . Memory (MB): peak = 691.230 ; gain = 237.867
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: adcv3_Decim2_0_0
+Command: synth_design -top adcv3_Decim2_0_0 -part xc7z020clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Device 21-9227] Part: xc7z020clg400-1 does not have CEAM library.
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 55216
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 1584.816 ; gain = 445.473
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'adcv3_Decim2_0_0' [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_Decim2_0_0/synth/adcv3_Decim2_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'Decim2' [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ipshared/dfa8/hdl/Decim2.v:4]
+INFO: [Synth 8-6157] synthesizing module 'fir_filter' [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ipshared/dfa8/hdl/fir_filter.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'fir_filter' (0#1) [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ipshared/dfa8/hdl/fir_filter.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Decim2' (0#1) [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ipshared/dfa8/hdl/Decim2.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'adcv3_Decim2_0_0' (0#1) [d:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.gen/sources_1/bd/adcv3/ip/adcv3_Decim2_0_0/synth/adcv3_Decim2_0_0.v:53]
+WARNING: [Synth 8-3848] Net p_149_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_150_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_151_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_152_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_153_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_154_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_155_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_156_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_157_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_158_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_159_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_160_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_161_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_162_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_163_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_164_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_165_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_166_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_167_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_168_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_169_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_170_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_171_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_172_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_173_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_174_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_175_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_176_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_177_out in module/entity fir_filter does not have driver.
+WARNING: [Synth 8-3848] Net p_178_out in module/entity fir_filter does not have driver.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:04 . Memory (MB): peak = 1707.109 ; gain = 567.766
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:02 ; elapsed = 00:00:04 . Memory (MB): peak = 1707.109 ; gain = 567.766
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:02 ; elapsed = 00:00:04 . Memory (MB): peak = 1707.109 ; gain = 567.766
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.016 . Memory (MB): peak = 1707.109 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1798.188 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.040 . Memory (MB): peak = 1802.852 ; gain = 4.664
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:04 ; elapsed = 00:00:09 . Memory (MB): peak = 1802.852 ; gain = 663.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:04 ; elapsed = 00:00:09 . Memory (MB): peak = 1802.852 ; gain = 663.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:04 ; elapsed = 00:00:09 . Memory (MB): peak = 1802.852 ; gain = 663.508
+---------------------------------------------------------------------------------
+DSP Debug: swapped A/B pins for adder 0000028B2CC6DE30
+DSP Debug: swapped A/B pins for adder 0000028B2CC6A470
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:09 . Memory (MB): peak = 1802.852 ; gain = 663.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 49    
+	   2 Input    8 Bit       Adders := 1     
++---Registers : 
+	               32 Bit    Registers := 81    
+	               31 Bit    Registers := 2     
+	               29 Bit    Registers := 1     
+	               27 Bit    Registers := 1     
+	               26 Bit    Registers := 1     
+	               24 Bit    Registers := 1     
+	                8 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Multipliers : 
+	              15x16  Multipliers := 2     
+	              13x16  Multipliers := 1     
+	              11x16  Multipliers := 1     
+	              10x16  Multipliers := 1     
+	               8x16  Multipliers := 1     
++---Muxes : 
+	   2 Input   16 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 3     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+DSP Debug: swapped A/B pins for adder 0000028B2CAD00C0
+DSP Debug: swapped A/B pins for adder 0000028B2CAD5B80
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:05 ; elapsed = 00:00:12 . Memory (MB): peak = 1802.852 ; gain = 663.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:16 . Memory (MB): peak = 1802.852 ; gain = 663.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:07 ; elapsed = 00:00:16 . Memory (MB): peak = 1802.852 ; gain = 663.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:07 ; elapsed = 00:00:16 . Memory (MB): peak = 1802.852 ; gain = 663.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:09 ; elapsed = 00:00:19 . Memory (MB): peak = 1802.852 ; gain = 663.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:09 ; elapsed = 00:00:19 . Memory (MB): peak = 1802.852 ; gain = 663.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:09 ; elapsed = 00:00:19 . Memory (MB): peak = 1802.852 ; gain = 663.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:09 ; elapsed = 00:00:19 . Memory (MB): peak = 1802.852 ; gain = 663.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:09 ; elapsed = 00:00:19 . Memory (MB): peak = 1802.852 ; gain = 663.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:09 ; elapsed = 00:00:19 . Memory (MB): peak = 1802.852 ; gain = 663.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++-----------------+-------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name      | RTL Name                            | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++-----------------+-------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|adcv3_Decim2_0_0 | inst/fir_filter_inst/sum_reg[11][0] | 4      | 2     | YES          | NO                 | YES               | 2      | 0       | 
++-----------------+-------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |CARRY4 |   212|
+|2     |LUT1   |    97|
+|3     |LUT2   |   547|
+|4     |LUT3   |   121|
+|5     |LUT4   |    80|
+|6     |LUT5   |    78|
+|7     |LUT6   |    85|
+|8     |SRL16E |     2|
+|9     |FDCE   |    10|
+|10    |FDRE   |   705|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:09 ; elapsed = 00:00:19 . Memory (MB): peak = 1802.852 ; gain = 663.508
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:06 ; elapsed = 00:00:17 . Memory (MB): peak = 1802.852 ; gain = 567.766
+Synthesis Optimization Complete : Time (s): cpu = 00:00:09 ; elapsed = 00:00:19 . Memory (MB): peak = 1802.852 ; gain = 663.508
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1802.852 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 212 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'adcv3_Decim2_0_0' is not ideal for floorplanning, since the cellview 'fir_filter' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1802.852 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 7f1cb62b
+INFO: [Common 17-83] Releasing license: Synthesis
+26 Infos, 32 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:09 ; elapsed = 00:00:23 . Memory (MB): peak = 1802.852 ; gain = 1091.352
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1802.852 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.runs/adcv3_Decim2_0_0_synth_1/adcv3_Decim2_0_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP adcv3_Decim2_0_0, cache-ID = af1b194596880f6e
+INFO: [Coretcl 2-1174] Renamed 2 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1802.852 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/Projects/ERN24004/Projects/PYNQ-Z1/ADC/ADC.runs/adcv3_Decim2_0_0_synth_1/adcv3_Decim2_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file adcv3_Decim2_0_0_utilization_synth.rpt -pb adcv3_Decim2_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Jan 13 15:29:43 2025...

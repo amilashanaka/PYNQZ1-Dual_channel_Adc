@@ -1,0 +1,52 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.626604",
+   "Default View_TopLeft":"-169,-168",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.7.1 2023-07-26 3bc4126617 VDI=43 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port S_AXI -pg 1 -lvl 0 -x 0 -y 240 -defaultsOSRD
+preplace port S_AXI1 -pg 1 -lvl 0 -x 0 -y 420 -defaultsOSRD
+preplace port S_AXI_LITE -pg 1 -lvl 0 -x 0 -y 360 -defaultsOSRD
+preplace port M_AXI_MM2S -pg 1 -lvl 9 -x 2370 -y 350 -defaultsOSRD
+preplace port M_AXI_S2MM -pg 1 -lvl 9 -x 2370 -y 370 -defaultsOSRD
+preplace port port-id_m_axi_mm2s_aclk -pg 1 -lvl 0 -x 0 -y 440 -defaultsOSRD
+preplace port port-id_s_axi_aresetn -pg 1 -lvl 0 -x 0 -y 460 -defaultsOSRD
+preplace port port-id_din_rdy -pg 1 -lvl 0 -x 0 -y 120 -defaultsOSRD
+preplace portBus data_in -pg 1 -lvl 0 -x 0 -y 100 -defaultsOSRD
+preplace inst anchor -pg 1 -lvl 7 -x 1880 -y 240 -defaultsOSRD
+preplace inst filter_ctrl -pg 1 -lvl 1 -x 170 -y 440 -defaultsOSRD
+preplace inst filter_map -pg 1 -lvl 2 -x 420 -y 450 -defaultsOSRD
+preplace inst dma -pg 1 -lvl 8 -x 2180 -y 410 -defaultsOSRD
+preplace inst Decim5_0 -pg 1 -lvl 6 -x 1590 -y -60 -defaultsOSRD
+preplace inst Decim5_1 -pg 1 -lvl 5 -x 1290 -y 70 -defaultsOSRD
+preplace inst Decim4_0 -pg 1 -lvl 4 -x 1010 -y 80 -defaultsOSRD
+preplace inst Decim2_0 -pg 1 -lvl 3 -x 720 -y 90 -defaultsOSRD
+preplace netloc Decim2_0_data_out 1 3 1 N 80
+preplace netloc Decim2_0_dout_rdy 1 3 1 N 100
+preplace netloc Decim4_0_data_out 1 4 1 N 70
+preplace netloc Decim4_0_dout_rdy 1 4 1 N 90
+preplace netloc Decim5_0_data_out 1 6 1 1750 -70n
+preplace netloc Decim5_0_dout_rdy 1 6 1 1740 -50n
+preplace netloc Decim5_1_data_out 1 5 1 1410 -60n
+preplace netloc Decim5_1_dout_rdy 1 5 1 1450 -40n
+preplace netloc data_in_1 1 0 3 NJ 100 NJ 100 520J
+preplace netloc din_rdy_1 1 0 3 NJ 120 NJ 120 580J
+preplace netloc filter_ctrl_gpio_io_o 1 1 1 N 450
+preplace netloc filter_map_en1 1 2 4 570J 210 890J 200 NJ 200 1470
+preplace netloc filter_map_en2 1 2 3 590J 220 NJ 220 1170
+preplace netloc filter_map_en3 1 2 2 600 250 880J
+preplace netloc filter_map_en4 1 2 1 580 130n
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 8 30 210 NJ 210 560 200 870 210 1160 210 1440 250 1760 370 2000
+preplace netloc s_axi_aresetn_1 1 0 8 20 200 NJ 200 550 190 860 -20 1150 -30 1460 40 1720 460 NJ
+preplace netloc anchor_0_m_axis 1 7 1 2010 240n
+preplace netloc axi_dma_0_M_AXI_MM2S 1 8 1 NJ 350
+preplace netloc axi_dma_0_M_AXI_S2MM 1 8 1 NJ 370
+preplace netloc ps7_0_axi_periph_M00_AXI 1 0 7 NJ 240 NJ 240 NJ 240 NJ 240 NJ 240 NJ 240 1730J
+preplace netloc ps7_0_axi_periph_M01_AXI 1 0 8 NJ 360 NJ 360 NJ 360 NJ 360 NJ 360 NJ 360 NJ 360 NJ
+preplace netloc ps7_0_axi_periph_M02_AXI 1 0 1 NJ 420
+levelinfo -pg 1 0 170 420 720 1010 1290 1590 1880 2180 2370
+pagesize -pg 1 -db -bbox -sgen -170 -160 2520 540
+"
+}
+0
